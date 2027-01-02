@@ -4,9 +4,9 @@
 
 | | 주소 |
 |---|---|
-| 본판 (빈 방) | https://chanho0223-cmyk.github.io/moim-talk/ |
-| 테스트 미리보기 (샘플 대화·투표·사진·답장) | https://chanho0223-cmyk.github.io/moim-talk/test/ |
-| 저장소 | https://github.com/chanho0223-cmyk/moim-talk |
+| 본판 (빈 방) | https://orionapp119.github.io/moim-talk/ |
+| 테스트 미리보기 (샘플 대화·투표·사진·답장) | https://orionapp119.github.io/moim-talk/test/ |
+| 저장소 | https://github.com/orionapp119/moim-talk |
 
 ---
 
@@ -55,9 +55,9 @@
 ### 1) 링크 / iframe (가장 간단)
 
 ```html
-<a href="https://chanho0223-cmyk.github.io/moim-talk/?name=부산%20동창%2076">우리 모임 소통방 열기</a>
+<a href="https://orionapp119.github.io/moim-talk/?name=부산%20동창%2076">우리 모임 소통방 열기</a>
 
-<iframe src="https://chanho0223-cmyk.github.io/moim-talk/?name=부산%20동창%2076"
+<iframe src="https://orionapp119.github.io/moim-talk/?name=부산%20동창%2076"
         style="width:100%;height:100vh;border:0" title="모임 소통방"></iframe>
 ```
 
